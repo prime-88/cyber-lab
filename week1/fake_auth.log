@@ -1,0 +1,8 @@
+Dec 18 08:01:12 server sshd[101]: Failed password for root from 203.0.113.5
+Dec 18 08:01:15 server sshd[101]: Failed password for root from 203.0.113.5
+Dec 18 08:01:19 server sshd[101]: Failed password for admin from 203.0.113.5
+Dec 18 08:02:03 server sshd[102]: Accepted password for prime from 192.168.1.10
+Dec 18 08:03:41 server sshd[103]: Failed password for root from 198.51.100.7
+Dec 18 08:03:44 server sshd[103]: Failed password for test from 198.51.100.7
+Dec 18 08:04:10 server sshd[104]: Accepted password for prime from 192.168.1.10
+Dec 18 08:05:22 server sshd[105]: Failed password for root from 203.0.113.5
